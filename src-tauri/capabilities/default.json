@@ -1,0 +1,43 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "enables the default permissions",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "fs:default",
+    "fs:allow-appdata-read-recursive",
+    "fs:allow-appdata-write-recursive",
+    "fs:allow-appdata-meta-recursive",
+    "fs:allow-mkdir",
+    "fs:allow-exists",
+    "fs:allow-read-text-file",
+    "fs:allow-write-text-file",
+    "fs:allow-rename",
+    "fs:allow-read-dir",
+    "fs:allow-remove",
+    "oauth:default",
+    "oauth:allow-start",
+    "oauth:allow-cancel",
+    "opener:default",
+    "updater:default",
+    "process:allow-restart",
+    {
+      "identifier": "http:default",
+      "allow": [
+        { "url": "https://www.patreon.com/*" },
+        { "url": "https://*.patreon.com/*" },
+        { "url": "https://*.patreonusercontent.com/*" },
+        { "url": "https://discord.com/*" },
+        { "url": "https://oauth2.googleapis.com/*" },
+        { "url": "https://www.googleapis.com/*" },
+        { "url": "https://youtubeanalytics.googleapis.com/*" },
+        { "url": "https://www.youtube.com/*" },
+        { "url": "https://youtube.com/*" },
+        { "url": "https://i.ytimg.com/*" }
+      ]
+    }
+  ]
+}

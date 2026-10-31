@@ -1,0 +1,15 @@
+# build + deps
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# machine-local build config (paths outside the repo; see README)
+src-tauri/.cargo/
+
+# local-only test fixtures: real campaign data + private paths
+tests/parity/
+
+# local dev config
+.claude/
+*.local
